@@ -15,7 +15,8 @@ to hierarchical VLA robots that keep moving while a slow planner is still thinki
   a training-free runtime scheduler for hierarchical VLA agents (VLM planner + π0.5 policy): requests plans ahead of need,
   chooses how far ahead to plan, and re-grounds cached subgoals on the current image.
   65k+ closed-loop rollouts on RoboMME; success within 65 s rises from 20% to 81% at 20 s planner latency. *(under review)*
-- **MR-Search** — multi-turn RL post-training for search agents: Qwen2.5-7B + LoRA-GRPO on a disaggregated
+- **Ops search agent RL** (built on the open-source [MR-Search](https://github.com/liuforge/MR-Search) framework) —
+  multi-turn RL post-training for an ops-QA search agent: Qwen2.5-7B + LoRA-GRPO on a disaggregated
   training / rollout / retrieval cluster (Ray + VERL + vLLM), outcome-first rewards with hard gates against reward hacking,
   and trace-driven badcase triage.
 
