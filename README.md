@@ -15,6 +15,11 @@ to hierarchical VLA robots that keep moving while a slow planner is still thinki
   a training-free runtime scheduler for hierarchical VLA agents (VLM planner + π0.5 policy): requests plans ahead of need,
   chooses how far ahead to plan, and re-grounds cached subgoals on the current image.
   65k+ closed-loop rollouts on RoboMME; success within 65 s rises from 20% to 81% at 20 s planner latency. *(planned submission to IROS)*
+- **[6B VLA post-training on one GPU](https://github.com/liuforge/lingbot-robotwin-posttrain)** —
+  full-parameter post-training of LingBot-VLA 2.0 on 50 bimanual RoboTwin 2.0 tasks with a single A800, 10k official closed-loop rollouts.
+  When loss kept falling but success didn't, I traced it to redundant image decoding (3.4× faster steps), a train/inference
+  normalization mismatch, and BF16 updates that were silently rounded away (<0.6% vs ~99.8% in FP32) — then built an
+  FP32-master / CPU-offloaded-optimizer runtime that fits on one 80 GB card.
 - **Ops search agent RL** (built on the open-source [MR-Search](https://github.com/liuforge/MR-Search) framework) —
   multi-turn RL post-training for an ops-QA search agent: Qwen2.5-7B + LoRA-GRPO on a disaggregated
   training / rollout / retrieval cluster (Ray + VERL + vLLM), outcome-first rewards with hard gates against reward hacking,
