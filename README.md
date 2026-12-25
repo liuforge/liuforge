@@ -14,7 +14,7 @@ to hierarchical VLA robots that keep moving while a slow planner is still thinki
 - **[Don't Wait for the Brain](https://liuforge.github.io/dont-wait-for-the-brain/)** ([code](https://github.com/liuforge/dont-wait-for-the-brain)) —
   a training-free runtime scheduler for hierarchical VLA agents (VLM planner + π0.5 policy): requests plans ahead of need,
   chooses how far ahead to plan, and re-grounds cached subgoals on the current image.
-  65k+ closed-loop rollouts on RoboMME; success within 65 s rises from 20% to 81% at 20 s planner latency. *(under review)*
+  65k+ closed-loop rollouts on RoboMME; success within 65 s rises from 20% to 81% at 20 s planner latency. *(planned submission to IROS)*
 - **Ops search agent RL** (built on the open-source [MR-Search](https://github.com/liuforge/MR-Search) framework) —
   multi-turn RL post-training for an ops-QA search agent: Qwen2.5-7B + LoRA-GRPO on a disaggregated
   training / rollout / retrieval cluster (Ray + VERL + vLLM), outcome-first rewards with hard gates against reward hacking,
@@ -24,7 +24,7 @@ to hierarchical VLA robots that keep moving while a slow planner is still thinki
 
 - **PACT**: Per-Variate Anchor Conditioning for High-Dimensional Time Series Forecasting — *Pattern Recognition* · [code](https://github.com/liuforge/PACT)
 - **PhysAdapt**: Physics-Consistent Adaptation of Frozen Time-Series Foundation Models for Ultra-Short-Term Probabilistic PV Forecasting — *Renewable Energy* · [code](https://github.com/liuforge/PhysAdapt)
-- **Don't Wait for the Brain**: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents — *under review*
+- **Don't Wait for the Brain**: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents — *planned submission to IROS*
 - **OmniPlan**: One Generator for Any-Schema Time Series via Latent Prototype Plans — *under review*
 
 #### 📫 Contact
